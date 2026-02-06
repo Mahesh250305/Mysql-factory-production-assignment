@@ -1,7 +1,7 @@
-# Mysql-factory-production-assignment
-MySQL assignment implementing factory &amp; production database with joins and aggregations.
+# Mysql-factory-production-assignments
+MySQL assignments implementing factory &amp; production database with joins and aggregations.
 
-# MySQL Factory & Production Database Assignment
+# MySQL Factory & Production Database Assignments
 
 ## 📌 Overview
 This repository contains a complete MySQL database assignment based on a *Factory and Production Management System*.  
@@ -39,6 +39,9 @@ Relationship:
 
 ## 📂 Assignment Breakdown
 
+### Assignment 1
+
+### Assignment 2
 ### ✅ Part A & B
 - Basic SELECT queries
 - Filtering using WHERE
